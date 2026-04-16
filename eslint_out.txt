@@ -1,0 +1,62 @@
+﻿
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\context\TournamentContext.jsx
+   5:14  error    Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            react-refresh/only-export-components
+   7:14  error    Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            react-refresh/only-export-components
+  47:5   error    Error: Cannot access variable before it is declared
+
+`updateLeaderboard` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  45 |   useEffect(() => {
+  46 |     localStorage.setItem('esports_teams', JSON.stringify(teams));
+> 47 |     updateLeaderboard();
+     |     ^^^^^^^^^^^^^^^^^ `updateLeaderboard` accessed before it is declared
+  48 |   }, [teams]);
+  49 |
+  50 |   useEffect(() => {
+
+  124 |   };
+  125 |
+> 126 |   const updateLeaderboard = () => {
+      |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 127 |     const stats = {};
+      | ^^^^^^^^^^^^^^^^^^^^^
+> 128 |     teams.forEach(t => {
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^
+> 152 |     setLeaderboard(sorted);
+      | ^^^^^^^^^^^^^^^^^^^^^
+> 153 |   };
+      | ^^^^^ `updateLeaderboard` is declared here
+  154 |
+  155 |   // Filtered views based on selectedGame
+  156 |   const filteredTeams = useMemo(() => {  react-hooks/immutability
+  48:6   warning  React Hook useEffect has a missing dependency: 'updateLeaderboard'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      react-hooks/exhaustive-deps
+  53:6   warning  React Hook useEffect has a missing dependency: 'updateLeaderboard'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      react-hooks/exhaustive-deps
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\About.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Bracket.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Dashboard.jsx
+  4:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Leaderboard.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Login.jsx
+  4:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Matches.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Registration.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\srav0\OneDrive\Desktop\Web Project\src\pages\Stats.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                    no-unused-vars
+  16:9   error  'progressionData' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 14 problems (12 errors, 2 warnings)
+
